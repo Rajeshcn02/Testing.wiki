@@ -3,6 +3,7 @@
 1. Generate SSH key
 2. Copy and paste the generated SSH key (Public) in Gitblit and Github Enterprise cloud
 3. Copy GitBlit Repository URL
+
 4. open git Bash and then enter the command 
            `` $ git clone --bare GitBlit_Repo_URL``
 5. list the repos
